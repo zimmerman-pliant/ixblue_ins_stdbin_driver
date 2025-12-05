@@ -1,6 +1,7 @@
 #pragma once
 
 #include <memory>
+#include <bitset>
 
 #include <boost/optional.hpp>
 
